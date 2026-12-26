@@ -53,7 +53,7 @@
     "ts-jest": "^29.4.0",
     "typescript": "^5.5.2",
     "vite": "^5.3.1",
-    "vite-plugin-dts": "^3.9.1",
+    "vite-plugin-dts": "^5.1.2",
     "vite-plugin-externalize-deps": "^0.8.0"
   }
 }
